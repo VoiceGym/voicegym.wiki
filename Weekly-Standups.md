@@ -1,4 +1,5 @@
 == Woche 1 ==
+
 *Woran haben wir letzte Woche gearbeitet?*
 - Wir haben einen internen Workshop durchgeführt und kamen zu dem Ergebniss das wir genau machen wollen was ich auch in den Antrag geschrieben habe
 - Tina hat einen kleine Liste +mini Reviews zusammengestellt über Software der letzten 2 Jahrzehnte die im Bereich Logopädie eingesetzt wurde
@@ -39,15 +40,16 @@
 
 
 == Woche 3 ==
-Letzte Woche:
+
+*Letzte Woche:*
 - Das Ressourcen Thema ist abgehakt wir benutzen JTransforms jetzt richtig, kein C Code oder Bibliotheken notwendig
 - Eine Helperklasse geschrieben die Transformationen von PCM Samples asynchron durchführen soll
 - Tests geschrieben dass die Ergebnisse der Transformationen den Erwartungen entsprechen
 - Designs gezeichnet, Gedanken zum Anwendungskonzept gemacht
 
-Diese Woche:
+*Diese Woche:*
 - Anforderungen festklopfen
 - Design abschließen und mit Ame besprechen
 
-Was hält uns auf:
+*Was hält uns auf:*
 - Unklarheit bezüglich unseres Gesamtkonzepts
