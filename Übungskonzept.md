@@ -2,7 +2,7 @@
 # Was ist eine Stimmübung?
 * Eine Übung ist eine klar umrissene Aufgabe die eine Person mit ihrer Stimme in ca. einer Minute absolvieren kann -> 1 Durchlauf (können beliebig oft wiederholt werden)
 * Übungen haben einen Titel und eine max. 280 Zeichen Zusammenfassung
-* Übungen können als ausführliche Beschreibung auch eine Mediendatei oder einen Link zu einer Webseite enthalten (optional)
+* Übungen können als ausführliche Beschreibung eine Mediendatei oder einen Link zu einer Webseite enthalten (optional)
 * Übungen werden aufgezeichnet, müssen aber nicht gespeichert werden
 * Durchläufe können von der übenden Person nach dem Durchlauf bewertet werden
 * Aufgenommene Durchläufe können im Gruppenmodus von Übungspartnern/Therapeuten bewertet/kommentiert werden
