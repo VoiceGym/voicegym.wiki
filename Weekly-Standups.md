@@ -1,0 +1,53 @@
+== Woche 1 ==
+*Woran haben wir letzte Woche gearbeitet?*
+- Wir haben einen internen Workshop durchgeführt und kamen zu dem Ergebniss das wir genau machen wollen was ich auch in den Antrag geschrieben habe
+- Tina hat einen kleine Liste +mini Reviews zusammengestellt über Software der letzten 2 Jahrzehnte die im Bereich Logopädie eingesetzt wurde
+- Ich habe mich um unsere Prozesse gekümmert (Ticketboard/Räumlichkeiten)
+- Wir haben gemeinsam aus unserem Workshop erste Tickets erstellt
+
+*Woran arbeiten wir diese Woche?*
+- Bibliothek und Lizenzrecherche
+- Vergleich FFTW und Jtransforms bibliothek (messen)
+- Raumfindung
+- Aus den groben Tickets kleinere Aufgaben zu machen 
+- Erste Designs überlegen
+
+*Was hält mich zurück?/Was beschäftigt mich?*
+
+- bisher nicht soviel, ein Arbeitsort wäre schön.
+
+
+== Woche 2 ==
+
+*Letzte Woche*:
+- Workflows abstimmen
+- Raumsuche
+- Projekt aufsetzen (Detailkram)
+- Bibliotheken austesten
+- Recherche
+
+*Diese Woche*:
+- Mockups
+- Tickets verfeinern
+- Optimieren der Transformation möglich? Brauchen wir wirklich nativen Code? 
+- Toolchain festklopfen
+
+*Schwierigkeiten*:
+- CMake und ndkbuild, aber besonders CMake
+- Testen von Code welcher Libs benutzt die nativ für Android kompiliert werden
+- Resourcenverbrauch
+
+
+== Woche 3 ==
+Letzte Woche:
+- Das Ressourcen Thema ist abgehakt wir benutzen JTransforms jetzt richtig, kein C Code oder Bibliotheken notwendig
+- Eine Helperklasse geschrieben die Transformationen von PCM Samples asynchron durchführen soll
+- Tests geschrieben dass die Ergebnisse der Transformationen den Erwartungen entsprechen
+- Designs gezeichnet, Gedanken zum Anwendungskonzept gemacht
+
+Diese Woche:
+- Anforderungen festklopfen
+- Design abschließen und mit Ame besprechen
+
+Was hält uns auf:
+- Unklarheit bezüglich unseres Gesamtkonzepts
