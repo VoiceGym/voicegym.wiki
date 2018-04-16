@@ -1,4 +1,4 @@
-== Woche 1 ==
+## Woche 1
 
 *Woran haben wir letzte Woche gearbeitet?*
 - Wir haben einen internen Workshop durchgeführt und kamen zu dem Ergebniss das wir genau machen wollen was ich auch in den Antrag geschrieben habe
@@ -17,8 +17,7 @@
 
 - bisher nicht soviel, ein Arbeitsort wäre schön.
 
-
-== Woche 2 ==
+## Woche 2
 
 *Letzte Woche*:
 - Workflows abstimmen
@@ -39,7 +38,7 @@
 - Resourcenverbrauch
 
 
-== Woche 3 ==
+## Woche 3
 
 *Letzte Woche:*
 - Das Ressourcen Thema ist abgehakt wir benutzen JTransforms jetzt richtig, kein C Code oder Bibliotheken notwendig
