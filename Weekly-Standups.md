@@ -7,7 +7,7 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 *Letzte Woche:*
 - Das Ressourcen Thema ist abgehakt wir benutzen JTransforms jetzt richtig, kein C Code oder Bibliotheken notwendig
 - Eine Helperklasse geschrieben die Transformationen von PCM Samples asynchron durchführen soll
-- Tests geschrieben dass die Ergebnisse der Transformationen den Erwartungen entsprechen
+- Tests geschrieben um zu verifizieren, dass die Ergebnisse der Transformationen den Erwartungen entsprechen
 - Designs gezeichnet, Gedanken zum Anwendungskonzept gemacht
 
 *Diese Woche:*
