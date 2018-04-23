@@ -1,6 +1,26 @@
 ## Ticketboard 
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
+## Woche 4
+
+### Letzte Woche:
+ 
+ * Übungskonzept ausgearbeitet
+ * Designs angefertigt
+ * Meeting mit Ame (Simply Secure)
+   - sehr produktiv
+   - Wir haben uns auf ein Minimal Viable Product geeinigt (und dabei viele Post-Its verbraucht :)
+   - Als erstes technische Tools umsetzen, Exercises/Übungen danach implementieren 
+ 
+### Diese Woche:
+ 
+ * Mit Ame erarbeitete Workflows in Tickets gießen
+ * Erstes RecordingView umsetzen
+ * Hoffentlich mal die Webseite aufsetzen
+
+### Was hält uns auf:
+
+ * Bei Lohnarbeit Stunden aufholen
 
 ## Woche 3
 
