@@ -1,6 +1,22 @@
 ## Ticketboard 
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
+
+## Woche 5
+
+### Letzte Woche: 
+- Angefangen die mit Amy erarbeiteten Designs und Workflows zu implementieren. - Einen SpectrogramView implementiert, welcher die Lautstärke frequenzaufgelöst zeichnen kann. (bisher mit Samplesound befüllt)
+- Den SpectrogramView optimiert damit das zeichnen nicht zum Ressourcenproblem wird
+- Mögliche Stimmübungen zusammengetragen.
+
+### Diese Woche:
+  - den SpectrogramView live mit Daten vom Mikrofon befüllen
+  - "Bugs" beseitigen
+
+### Was hielt uns auf:
+  - Interpolation von Daten (wir benutzen jetzt aus Apache Commons-Math den SplineInterpolator - könnte eventuell zum Ressourcenproblem werden, müssen wir noch testen)
+
+
 ## Woche 4
 
 ### Letzte Woche:
