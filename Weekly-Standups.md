@@ -4,14 +4,18 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 
 ## Woche 6
 ### Letzte Woche:
-- Weiter an unserem MVP gearbeitet
+- MVP: Record Mode (Funktionalität ~60% Fertig)
 - Spektrogramm läuft mit Mikrofondaten und es lassen sich schon Stimmübungen damit durchführen (wenn man sich mit Spektrogrammen auskennt)
 - Performance ist noch nicht am Gerätelimit (Samsung S4 mini)
+
 ### Diese Woche:
-- Auf die Gulaschprogrammiernacht und weiter am MVP arbeiten
+- Auf die Gulaschprogrammiernacht 
+- MVP: Record Mode abschließen
+- MVP: Play Mode anfangen
 
 ### Was hielt uns auf:
 - Das lange Wochenende
+
 
 ## Woche 5
 
