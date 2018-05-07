@@ -2,6 +2,17 @@
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
 
+## Woche 6
+### Letzte Woche:
+- Weiter an unserem MVP gearbeitet
+- Spektrogramm läuft mit Mikrofondaten und es lassen sich schon Stimmübungen damit durchführen (wenn man sich mit Spektrogrammen auskennt)
+- Performance ist noch nicht am Gerätelimit (Samsung S4 mini)
+### Diese Woche:
+- Auf die Gulaschprogrammiernacht und weiter am MVP arbeiten
+
+### Was hielt uns auf:
+- Das lange Wochenende
+
 ## Woche 5
 
 ### Letzte Woche: 
