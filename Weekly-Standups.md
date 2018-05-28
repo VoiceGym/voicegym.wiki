@@ -2,6 +2,19 @@
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
 
+## Woche 8
+### Letzte Wochen:
+- "Hamburger" Menu angelegt um zwischen den verschiedenen App-Teilen umschalten zu können
+- Record Activity soweit fertig gestellt, dass sich jetzt Aufnahmen im MP4 Format abspeichern lassen
+- Projekt aufgeräumt und nicht mehr benutzten Code entfernt
+
+### Diese Woche:
+- Spectrogram Activity refactoren damit diese aus Fragments zusammengesetzt wird
+- Playback Activity
+
+### Was hielt uns auf: 
+- nach den vielen Feiertagen und Abwesenheiten wieder ins arbeiten kommen
+
 ## Woche 6
 ### Letzte Woche:
 - MVP: Record Mode (Funktionalität ~60% Fertig)
