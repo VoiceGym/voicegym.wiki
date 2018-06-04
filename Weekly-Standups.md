@@ -1,6 +1,16 @@
 ## Ticketboard 
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
+## Woche 9
+Letzte Woche: 
+- Bisherigen Code überarbeitet um ihn besser wiederverwenden zu können
+- Den Aufnahmeteil unseres MVPs abgeschlossen.
+- Den Replayteil unseres MVPs begonnen
+
+Diese Woche:
+- Replay & Bewertungs Funktion nach Aufnahme fertigstellen
+- (wenns gut läuft) MP4 wieder öffnen und in Replay Mode darstellen
+
 
 ## Woche 8
 ### Letzte Wochen:
