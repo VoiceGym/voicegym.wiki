@@ -4,8 +4,8 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
-
 ## Woche 10
+
 Letzte Woche: 
 - Den Replayteil unseres MVPs fertiggestellt, Bewertungsfunktion fehlt noch
 - Datenmodell zur Speicherung von Metadaten angelegt
@@ -13,12 +13,13 @@ Letzte Woche:
 
 Diese Woche:
 - MP4 Aufnahmen anzeigen und in einem Replay-View öffnen
+- Spektrogramm besser isolieren um das erstellen anderer visueller Feedbackinstrumente zu vereinfachen
+- Debuggen und Code vereinheitlichen
 - Webseite aufsetzen
 
 Blocker waren:
 - Zwei Tage an anderem Projekt
-- Android Grundlagen 
-
+- Android Grundlagen
 
 ## Woche 9
 Letzte Woche: 
