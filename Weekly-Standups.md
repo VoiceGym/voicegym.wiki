@@ -3,7 +3,7 @@
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
 
 Technologie:
-Wir schreiben eine native Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
+Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
 ## Woche 10
 Letzte Woche: 
