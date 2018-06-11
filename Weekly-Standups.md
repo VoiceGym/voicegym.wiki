@@ -1,6 +1,25 @@
 ## Ticketboard 
 
 Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voicegym.myjetbrains.com/youtrack/agiles/103-0/104-3)
+
+Technologie:
+Wir schreiben eine native Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
+
+## Woche 10
+Letzte Woche: 
+- Den Replayteil unseres MVPs fertiggestellt, Bewertungsfunktion fehlt noch
+- Datenmodell zur Speicherung von Metadaten angelegt
+- Treffen mit Fiona
+
+Diese Woche:
+- MP4 Aufnahmen anzeigen und in einem Replay-View öffnen
+- Webseite aufsetzen
+
+Blocker waren:
+- Zwei Tage an anderem Projekt
+- Android Grundlagen 
+
+
 ## Woche 9
 Letzte Woche: 
 - Bisherigen Code überarbeitet um ihn besser wiederverwenden zu können
