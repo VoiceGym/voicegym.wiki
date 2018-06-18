@@ -10,6 +10,7 @@ Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung 
 Letzte Woche:
 Ich habe das Gefühl es war sehr produktiv und hat uns deutlich weiter gebracht auch wenn hier nicht so viele Punkte aufzulisten sind.
 - Bugs beseitigen, Interfaces für bestimmte Komponenten definiert, Code vereinheitlicht
+- Erste Konfigurationsmöglichkeiten durch Benutzer
 - Webseite online gestellt
 - UI für Liste von Aufnahmen angefangen
 
