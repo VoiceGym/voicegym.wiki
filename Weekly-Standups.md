@@ -4,6 +4,22 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
+
+## Woche 11
+
+Letzte Woche:
+Ich habe das Gefühl es war sehr produktiv und hat uns deutlich weiter gebracht auch wenn hier nicht so viele Punkte aufzulisten sind.
+- Bugs beseitigen, Interfaces für bestimmte Komponenten definiert, Code vereinheitlicht
+- Webseite online gestellt
+- UI für Liste von Aufnahmen angefangen
+
+Diese Woche:
+- UI für Liste von Aufnahmen fertig stellen
+- MP4 Aufnahmen anzeigen und in einem Replay-View öffnen
+
+Keine Blocker
+
+
 ## Woche 10
 
 Letzte Woche: 
