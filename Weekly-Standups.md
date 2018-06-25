@@ -5,6 +5,18 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 12
+Letzte Woche:
+- Aufnahmenliste fertiggestellt
+- Logarithmische Skalierung des Spektrogramms 
+- Großes Refactoring unserer Recording UI und des Spektrogramms
+
+Diese Woche:
+- Gespeicherte Aufnahmen (MP4) in der Playback-UI darstellen
+- Refactoring abschließen
+- Planung wie es jetzt weitergeht, (Treffen mit Andreas vereinbaren)
+
+
 ## Woche 11
 
 Letzte Woche:
