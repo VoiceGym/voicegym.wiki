@@ -8,7 +8,7 @@ Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung 
 ## Woche 13
 Letzte Woche: 
 - Stundenzettel
-- Refactoring beendet, eigene Komponenten per XML Datei konfigurierbar gemacht
+- Refactoring beendet und damit viele Bugs nicht-existent gemacht, eigene Komponenten per XML Datei konfigurierbar gemacht
 - Verschiedene Layouts für Portrait oder Landscapemodus erstellt, erzwingen des Landscapemodus deaktiviert
 
 Diese Woche:
@@ -19,7 +19,6 @@ Diese Woche:
 Blocker: 
 - Lohnarbeit hat KayleeTheMech geplagt, pektinasen von Prokrastination
 
-Diese Woche: 
 ## Woche 12
 Letzte Woche:
 - Aufnahmenliste fertiggestellt
