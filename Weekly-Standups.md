@@ -5,6 +5,21 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 13
+Letzte Woche: 
+- Stundenzettel
+- Refactoring beendet, eigene Komponenten per XML Datei konfigurierbar gemacht
+- Verschiedene Layouts für Portrait oder Landscapemodus erstellt, erzwingen des Landscapemodus deaktiviert
+
+Diese Woche:
+- Einblendung einer Frequenzskala im Spektrogramm fertig stellen 
+- Gespeicherte Aufnahmen (MP4) in der Playback-UI darstellen
+- Planung weiterer Funktionen
+
+Blocker: 
+- Lohnarbeit hat KayleeTheMech geplagt, pektinasen von Prokrastination
+
+Diese Woche: 
 ## Woche 12
 Letzte Woche:
 - Aufnahmenliste fertiggestellt
@@ -15,7 +30,6 @@ Diese Woche:
 - Gespeicherte Aufnahmen (MP4) in der Playback-UI darstellen
 - Refactoring abschließen
 - Planung wie es jetzt weitergeht, (Treffen mit Andreas vereinbaren)
-
 
 ## Woche 11
 
