@@ -5,6 +5,21 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+##Woche 14
+
+Letzte Woche:
+- kleinere Verbesserungen an Record UI in Rücksprache mit unserer Logopädin
+- Frequenzskala
+- die Playback UI angefangen
+
+Diese Woche:
+- Playback UI
+- Planung weiteres Vorgehen / weiterer Funktionen
+
+Blocker:
+- Krankheit
+
+
 ## Woche 13
 Letzte Woche: 
 - Stundenzettel
