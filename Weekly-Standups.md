@@ -5,6 +5,17 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 15
+
+Letzte Woche:
+
+- Meeting mit Andreas
+- Decoding von Audiodateien fast abgeschlossen
+
+Diese Woche:
+
+- wie letzte Woche
+
 ##Woche 14
 
 Letzte Woche:
