@@ -5,6 +5,18 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 16
+
+Letzte Woche:
+- Auf Anregung von Andreas ein paar Sachen nachgeschaut, Resultat davon ist dass wir unser Spektrogram jetzt auf einem eigenen Thread rendern (beim scrollen deutlich ruckelfreier)
+- beschlossen die App von der Funktionalität im Projektzeitraum erstmal nicht mehr viel weiterzuentwickeln sondern abzuschließen, stattdessen wollen wir uns die letzte Zeit darauf konzentrieren, sinnvolle Übungen für eine App zu finden und die auf unserer Webseite zu sammeln.
+- Den bisherigen Ansatz weggeworfen eine getrennte Playback Oberfläche zu basteln
+
+Diese Woche:
+- Öffnen einer gespeicherten Aufnahme in der bisherigen Recording Oberfläche
+- Preview abspielen und darstellen in der Aufnahmeliste
+- Alpha Version vorbereiten
+
 ## Woche 15
 
 Letzte Woche:
