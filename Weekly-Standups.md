@@ -5,6 +5,20 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 17
+Letzte Woche:
+- inhaltlich nichts passiert
+- mit Yvonne vom Filmteam telefoniert und Projekt vorgestellt
+- Räumlichkeiten organisiert für den Rest der Projektzeit
+
+Diese Woche: 
+- Vorhaben von letzter Woche
+
+Blocker waren:
+- Lohnarbeit und Hitze bei Yvonne
+- Hitze bei Saskia
+- Prüfungen bei Tina
+
 ## Woche 16
 
 Letzte Woche:
