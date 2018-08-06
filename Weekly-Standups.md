@@ -7,7 +7,8 @@ Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung 
 
 ## Woche 18
 Letzte Woche:
-- gekämpft mit dem decodieren von MP4 Aufnahmen und der Darstellung in der bisherigen UI
+- Darstellung von Aufnahmen in der bisherigen Record UI
+- gekämpft mit dem decodieren von MP4 Aufnahmen 
 
 Diese Woche: 
 - Vorhaben von Woche 16; auf Alpha Version hinarbeiten
