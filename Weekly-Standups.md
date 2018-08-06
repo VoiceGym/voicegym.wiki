@@ -5,6 +5,17 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 18
+Letzte Woche:
+- gekämpft mit dem decodieren von MP4 Aufnahmen und der Darstellung in der bisherigen UI
+
+Diese Woche: 
+- Vorhaben von Woche 16; auf Alpha Version hinarbeiten
+
+Blocker waren:
+- eine Implementation finden welche MP4s ordentlich für alle API level decodieren kann
+- Urlaub und Hitze
+
 ## Woche 17
 Letzte Woche:
 - inhaltlich nichts passiert
