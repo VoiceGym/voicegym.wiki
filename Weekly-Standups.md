@@ -5,6 +5,21 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 19
+Letzte Woche:
+- Decodieren und Encodieren von Aufnahmen funktioniert jetzt zuverlässig auf den getesteten API Stufen.
+- Kleinere Bugs beseitigt
+- Begonnen Alpha Version vorzubereiten
+
+Diese Woche:
+An Alpha Version arbeiten
+- Bugs fixen und den Encoding/Decoding Code verschönern
+- Design aufhübschen und vereinheitlichen
+- LiveView pausieren
+
+Blocker letzte Woche:
+- Coden hat mich davon abgehalten ordentlich mit Leuten zu kommunzieren ^^
+
 ## Woche 18
 Letzte Woche:
 - Darstellung von Aufnahmen in der bisherigen Record UI
