@@ -5,6 +5,24 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 20
+
+Letzte Woche:
+- Alpha Design vereinheitlicht, Debugging Hilfen entfernt
+- Kleinere bekannte Bugs beseitigt
+- Unsere paar Menüpunkte auf Englisch, Französisch, Türkisch übersetzt wobei letzteres evtl. so schlecht ist dass ich es erstmal wieder rausnehme
+- Erstes signiertes APK Release vorbereitet
+
+Diese Woche:
+- Taggen der Aufnahmen ermöglichen, Anzeigen in der Tags in Liste
+- Button Icons überarbeiten, evtl ein Opensource Icon Set auftreiben
+- Evtl. (bei neueren Android Versionen) Rechte erst dann anfordern wenn aktiv benötigt 
+- Herausbekommen was für ein Release bei Play Store und F-Droid noch zu tun ist
+- Anleitung zur Benutzung und Vorstellung der App auf der Webseite
+
+Blocker:
+- ^^ Motorrad Fahrstunden und soziale Verpflichtungen
+
 ## Woche 19
 Letzte Woche:
 - Decodieren und Encodieren von Aufnahmen funktioniert jetzt zuverlässig auf den getesteten API Stufen.
