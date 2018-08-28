@@ -5,6 +5,22 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 21
+Letzte Woche:
+- Button Icons überarbeitet
+- Ein Farbschema für die App ausgewählt, sieht sehr viel professioneller aus
+- App auf verschiedenen Android Versionen getestet 
+
+Diese Woche:
+- Taggen der Aufnahmen ermöglichen, Anzeigen in der Tags in Liste
+- Logo Redesignen
+- Evtl. (bei neueren Android Versionen) Rechte erst dann anfordern wenn aktiv benötigt 
+- Herausbekommen was für ein Release bei Play Store und F-Droid noch zu tun ist
+- Anleitung zur Benutzung und Vorstellung der App auf der Webseite
+
+Blocker:
+- Filmdreh und diesbezügliche Aufregung
+
 ## Woche 20
 
 Letzte Woche:
