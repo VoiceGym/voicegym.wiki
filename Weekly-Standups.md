@@ -7,7 +7,7 @@ Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung 
 
 ## Woche 22
 Letzte Woche:
-- Taggen der Aufnahmen ermöglicht, Anzeigen der Tags in Liste
+- Favorisieren von Aufnahmen ermöglicht, Anzeigen der Favs in Liste
 - Am Design gearbeitet
 - Design Coaching bei Amy
 
