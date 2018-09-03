@@ -5,6 +5,16 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 22
+Letzte Woche:
+- Taggen der Aufnahmen ermöglicht, Anzeigen der Tags in Liste
+- Am Design gearbeitet
+- Design Coaching bei Amy
+
+Diese Woche: 
+- Design nochmal überarbeiten
+- Sonst wie letzte Woche
+
 ## Woche 21
 Letzte Woche:
 - Button Icons überarbeitet
