@@ -5,6 +5,18 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 23
+Letzte Woche:
+- Alpha Version für interne Tests im Google Playstore hochgeladen / F-Droid vertagt post demo-day
+- Designoptimierungen umgesetzt
+- Entwurf einer Anleitung wie unser Spektrogrammrekorder in der Stimmtherapie eingesetzt werden kann
+
+Diese Woche:
+- Logo Redesignen
+- Website umgestalten
+- Grafische Einführung in die App auf der Webseite
+- Anleitung wie Übungen mit einem Spektrogramm durchgeführt werden kann
+
 ## Woche 22
 Letzte Woche:
 - Favorisieren von Aufnahmen ermöglicht, Anzeigen der Favs in Liste
