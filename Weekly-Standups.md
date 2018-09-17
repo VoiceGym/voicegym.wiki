@@ -5,6 +5,19 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+# Woche 24
+Letzte Woche:
+- Automatisiertes Testing und Bugfixes (ein paar Iterationen Alpha Versionen)
+- Website angefangen
+
+Diese Woche:
+- App in Playstore für größeres Publikum einführen.
+- Logo Redesignen
+- Website
+- Grafische Einführung in die App auf der Webseite
+- Anleitung wie Übungen mit einem Spektrogramm durchgeführt werden kann
+
+
 ## Woche 23
 Letzte Woche:
 - Alpha Version für interne Tests im Google Playstore hochgeladen / F-Droid vertagt post demo-day
