@@ -15,8 +15,6 @@ Die App Voicegym gibt einfaches visuelles Feedback zur Tonlage und zur Betonung.
 
 Wie die einzelnen Merkmale im Spektrogramm zu sehen sind, und wie sie geübt werden können erfahrt ihr hier getrennt je nach Merkmal.
 
-<span style="color:{{ site.colorpalette.accent }}">HINWEIS:</span> Dieser Text geht davon aus, dass du ein Stereotypes cis weibliches Passing erreichen möchtest.
-
 ## Elemente des Stimmtrainings
 
 ### 1. Stimmlage
