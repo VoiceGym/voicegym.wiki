@@ -5,6 +5,20 @@ Ihr findet unsere zweiwöchigen Sprints auf unserem [Ticketboard](https://voiceg
 Technologie:
 Wir schreiben eine Android Anwendung in Kotlin (API Level 19 - z.B. ein Samsung S4 mini)
 
+## Woche 25
+Letzte Woche:
+- Release Candidate auf Playstore freigegeben
+- Bugs suchen
+- Logo redesign gecancelt, because of bad layout skills
+- Website neu aufgelegt
+- Grafische Einführung
+- Inhaltliche Arbeit an Texten
+
+Diese Woche:
+- Inhaltliche Arbeit an Übungstexten für die Website
+- einen besonders nervigen Bug finden und beheben 
+- About this App / Lizenz text usw. in die Anwendung einfügen
+
 ## Woche 24
 Letzte Woche:
 - Automatisiertes Testing und Bugfixes (ein paar Iterationen Alpha Versionen)
