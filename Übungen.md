@@ -1,12 +1,12 @@
 ## Einleitung
 
-(Räumliche und technische Bedingungen)
-wenig Nebengeräusch, kurzer Abstand zum guten Mikrofon (Headset?) (aber nicht Übersteuern)
-Spiegel oder Videoaufnahmen als zusätzliche Hilfen
+Räumliche und technische Bedingungen
+Um die App gut nutzen zu können ist ein stiller raum in dem es wenige Nebengeräusche gibt am besten und der Abstand zum Mikrofon sollte nicht zu groß sein.
+Für viele Übungen sind Spiegel oder Videoaufnahmen als zusätzliche Hilfen sehr gut.
 
-Vergleichen: eine gute Übung ist es, das geübte Merkmal zu Übertreiben oder auch ein Negativbeispiel aufzunehmen und dann diese beiden Aufnahmen zu nutzen im die Zielstimme zu finden, besonders beim Üben der Betonung. (Monoton ggü übertrieben bitchy)
+Um die einezelnen Stimm- und Sprechmerkmale kontrollieren zu könne und das richtige Maß zu finden ist es immer gut zu vergleichen oder zu kontrastieren, also das gewünschte Merkmal einmal zu übertreiben und dann ein Negativbeispiel bzw. das Gegenteil aufzunehmen und diese beiden Aufnahmen zu nutzen um die dazwischenliegende Zielstimme zu finden.
 
-üben: von ton zu silben zu gelesenen wörtern zu spontanen wörten gelesene sätze zu spontane sätze zu gelesenen Texten zu spontanen texten zur alltags(nahen) Situation: Dialog bis zum unerwartet etwas gefragt werden. Systematisches üben in kleinen schritten ohne vorgreifen ist am effizientesten, so lange die Motivation nicht darunter leidet (singen, stimmen imitieren und rumalbern zur auflockerung zwischendurch ist uA deshalb auch sehr wichtig)
+Beim üben ist es sinnvoll immer von den einfacheren Übungen zu den darauf aufbauenden schwierigeren Übungen vorzugehen. Für die Stimme heisst das ein bestimmtes Merkmal zunächst einmal nur auf Tonebene zu üben. Erst wenn das sicher beherrscht wird, wird vom Ton zu Silben, dann zu gelesenen Wörtern, zu spontanen Wörtern zu gelesenen Sätzen zu spontanen Sätzen, zu gelesenen Texten zur spontanen Sprache und von dort zur alltags(nahen) Situation: vom Dialog bis zum unerwartet etwas gefragt werden. Systematisches Üben in solchen kleinen Schritten ohne vorzugreifen ist am effizientesten, so lange die Motivation nicht darunter leidet. Singen, Stimmen imitieren und Rumalbern zur Auflockerung zwischendurch ist deshalb auch sehr wichtig und schult sehr die Wahrnehmung der Stimme wenn es aufgenommen und danach angehört wird.
 
 
 Taschenfalten
