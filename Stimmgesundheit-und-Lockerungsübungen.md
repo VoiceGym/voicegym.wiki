@@ -27,9 +27,13 @@ Stimmschädigendes Verhalten:
 - Kaffee und schwarzer Tee, saures und scharfes Essen
 
 
+Reihenfolge:
 1. Haltung und Tonus
 2. Atmung
 3. Stimme
+Eine gute Haltung ist die Voraussetzung für eine frei fließende Atmung die wiederum erst eine effiziente und schonende Stimmgebung ermöglicht. 
+Das Ziel bei Haltungsübungen ist eine entspannte aufgerichtete Haltung. Vielen hilft das Bild dass der Körper an einem imaginären Faden aufgehängt ist der am (ggf vorhandenen) Haarwirbel des Kopfes beginnt. Insbesondere das Becken sollte locker sein, so dass der Bauch sich frei bewegen kann. Die Schultern und der hals sind häufig verspannt, das wirkt sich auch auf die Stimme aus. Besonders bei hoher und lauter Stimme solltet ihr auf Lockerheit und entspannte Atmung achten.
+Die Stimme aufzuwärmen geht am besten in einer angenehmen anstrengungslosen Stimmlage, es geht dabei um Lockerung und nicht darum besondere Leistungen zu erreichen. Es gibt auf Youtube viele Videos zum aufwärmen vor dem Singen, (sarah Brickels zB) die Übungen sind genauso gut für die Sprechstimme. Am besten sucht ihr euch eines davon aus dass ihr vor dem Üben zu eurem Standardprogramm machen könnt.
 
 ## Aufwärmen und Lockerungsübungen
 
