@@ -1,0 +1,58 @@
+## Stimmgesundheit
+
+Ihr seid selbst für eure Stimme verantwortlich! Stimmübungen können anstrengend und stimmschädigend sein, am besten wäre es deswegen wenn ihr mit einem Logopäd*in zusammen arbeitet. Bitte versucht jemanden zu finden, der euch beim üben hin und wieder auf die metaphorischen Finger schaut.
+
+Ihr macht das auf eigenes Risiko! Es ist eure Stimme.
+
+Weiter unten werden wir euch verschiedene Lockerungs- und Stimmaufwärmübungen zeigen. 
+
+**Wichtig ist, dass ihr eure Schwächen kennt, und euch die entsprechenden Übungen für euch heraussucht.**
+
+Beispiel: wenn ihr schon locker seid braucht ihr vermutlich keine Lockerungsübungen. Wenn euere Körperspannung generell eher hoch ist braucht ihr eher keine anregenden Übungen machen. Fast alle profitieren aber von Lockerungs und Atemübungen.
+
+Bei bestimmten Stimmstörungen sind auch nicht alle Stimmübungen die wir vorstellen möglich, euch einmal diagnostizieren zu lassen wäre hilfreich.
+Es ist wichtig, dass ihr eine gesunde Stimme für die Stimmübungen auf dieser Seite habt.
+
+Generell wäre es auch wirklich hilfreich wenn ihr stimmschädigendes Verhalten unterlasst.
+
+Stimmschädigendes Verhalten:
+- Rauchen (egal ob Tabak oder auch den hygroskopischen Propylenglykoldampf (Dampfen))
+- Alkohol
+- Kaffee und schwarzer Tee
+- häufiges Räuspern
+
+## Aufwärmen und Lockerungsübungen
+
+Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist euer Kreislauf? 
+
+### Körper aufwärmen und Atemübungen
+
+Die Reihenfolge der Übungen ist zufällig.
+ 
+1. Oberkörper mit einem hörbaren Ausatmen nach vorne fallen lassen. Kurz hängen lassen. Sobald ihr einatmen müsst, Wirbel für Wirbel zusammen mit dem Einatmen aufrichten. 
+
+2. Schultern stark hochziehen, 10 Sekunden halten und gleichzeitig einatmen, bewusst aufrichten und während dem ausatmen die Schultern fallen lassen (5x)
+
+3. Auf Zehenspitzen stehend, abwechselnd links und rechts versuchen nach etwas zu greifen was ihr gerade so (nicht mehr) erreichen könnt.
+
+4. In den Bauch atmen. Eine Hand auf den Bauch legen und bewusst so atmen dass euer Bauch die Hand bewegt.
+
+5. Eine Minute lang Hampelmänner ''Jumping Jacks'' springen.
+
+6. Vom Hals ausgehend mit der linken Hand die Muskeln auf eure rechte Körperseite abklopfen
+
+### Stimme aufwärmen
+
+Denkt an ein ein Glas Wasser, welche ihr zwischen den Übungen schlucken könnt um z.B. räuspern zu vermeiden
+
+1. Atmung vertiefen, mehrfach kurz in den Bauch einatmen, auf ffff ausatmen.
+
+2. Gähnen simulieren. Achtet darauf wie sich euer Rachen dabei anfühlt.
+
+3. Summen, bitte auf die Buchstaben u und i anfangen.
+
+4. Aufsteigendes Glissando, bei knapp über 100 Hz anfangen einen Ton (ruhig auf i,u,e,o und a) zu singen und den Ton kontinuierlich anheben bis etwa 300 Hz. Versucht nicht vor dem üben eure Extreme auszuloten.
+
+5. Absteigendes Glissando, bei etwa 300 Hz einen Ton singen und versuchen ihn kontinierlich auf etwa 100 Hz abzusenken
+
+Wenn ihr musikalisch seid und Töne trefft könnt ihr Übungen 4 und 5 auch gerne als Tonleitern singen.
