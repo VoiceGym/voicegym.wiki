@@ -56,15 +56,7 @@ Der Stimmsitz ist sicherlich die am wenigsten gut beschreibbare Qualität der St
 Die Körpersprache kann natürlich im Spektrogramm nicht direkt gesehen werden, aber sie unterstützt sehr die Zielstimme. Spiegel oder Videoaufnahmen als zusätzliche Hilfen sind zum Üben deshalb sehr gut. Häufiger Blickkontakt zu einem imaginierten Gegenüber, Lächeln und deutliche Gestik und Mimik tragen zu einer Annäherung an die Zielstimme sehr viel bei. Um zu Sprechen wie ein Stimmvorbild ist es oft einfacher deren Gestik und Mimik zu imitieren als sich allein auf die Stimme zu konzentrieren. Bei der Gestik ist besonders deutlich dass sehr viel weniger Raum beansprucht wird (vor allem der Bereich vor dem Körper, höher/näher zum Gesicht) als bei einer männlicheren Sprechweise und die Bewegungen fließender sind. Auch hier hilft es wieder die Extreme auszuprobieren und dann einen für sich passenden Bereich zwischen den Extremen zu finden.
 
 
-### 7. Anmerkungen zum späteren löschen oder an der richtigen stelle oben einarbeiten
 
-(Räumliche und technische Bedingungen)
-wenig Nebengeräusch, kurzer Abstand zum guten Mikrofon (Headset?) (aber nicht Übersteuern)
-Spiegel oder Videoaufnahmen als zusätzliche Hilfen
-
-Vergleichen: eine gute Übung ist es, das geübte Merkmal zu Übertreiben oder auch ein Negativbeispiel aufzunehmen und dann diese beiden Aufnahmen zu nutzen im die Zielstimme zu finden, besonders beim Üben der Betonung. (Monoton ggü übertrieben bitchy)
-
-üben: von ton zu silben zu gelesenen wörtern zu spontanen wörten gelesene sätze zu spontane sätze zu gelesenen Texten zu spontanen texten zur alltags(nahen) Situation: Dialog bis zum unerwartet etwas gefragt werden. Systematisches üben in kleinen schritten ohne vorgreifen ist am effizientesten, so lange die Motivation nicht darunter leidet (singen, stimmen imitieren und rumalbern zur auflockerung zwischendurch ist uA deshalb auch sehr wichtig)
 
 (auf deep stealth video hinweisen? Ich finde: ja)
 uU auch wikipedia-artikel "gesangspädagogik" zur Vertiefung
