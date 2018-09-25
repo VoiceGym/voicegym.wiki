@@ -27,6 +27,10 @@ Stimmschädigendes Verhalten:
 - Kaffee und schwarzer Tee, saures und scharfes Essen
 
 
+1. Haltung und Tonus
+2. Atmung
+3. Stimme
+
 ## Aufwärmen und Lockerungsübungen
 
 Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist eure Atmung? 
@@ -41,7 +45,7 @@ Die Reihenfolge der Übungen ist zufällig.
 
 3. Auf Zehenspitzen stehend, abwechselnd links und rechts versuchen nach etwas zu greifen was ihr gerade so (nicht mehr) erreichen könnt.
 
-4. In den Bauch atmen. Eine Hand auf den Bauch legen und bewusst so atmen dass euer Bauch die Hand bewegt.
+4. In den Bauch atmen. Eine Hand auf den Bauch legen und bewusst so atmen dass euer Bauch die Hand bewegt. Dabei solltet ihr den Atem ganz von allein fließen lassen ohne zu versuchen ihn zu kontrollieren. Spürt einfach nur die Bewegung eures Atems. Wenn ihr angespannt seid ist diese Übung leichter im Liegen und mit geschlossenen Augen. Die für Stimmübungen hilfreichste Atmung geschieht ganz von allein, die meiste Bewegung findet dabei am Bauch (das Zwerchfell ist der Hauptatmmuskel) statt. Achtet auch bei den Übungen darauf dass ihr nicht zu hoch atmet, etwa indem ihr die Schultern hochzieht. Falls das geschieht hilft es oft wieder auf eine entspannte aufgerichtete Haltung zu achten und anschließend einige Male entspannt mit geschlossenen Augen auf "Schschsch" auszuatmen. Wenn das nicht reicht helfen Entspannungsübungen wie zum Beispiel progressive Muskelentspannung.
 
 5. Eine Minute lang Hampelmänner ''Jumping Jacks'' springen.
 
