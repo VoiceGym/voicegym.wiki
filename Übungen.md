@@ -10,6 +10,10 @@ Um die einezelnen Stimm- und Sprechmerkmale kontrollieren zu könne und das rich
 
 Beim üben ist es sinnvoll immer von den einfacheren Übungen zu den darauf aufbauenden schwierigeren Übungen vorzugehen. Für die Stimme heisst das ein bestimmtes Merkmal zunächst einmal nur auf Tonebene zu üben. Erst wenn das sicher beherrscht wird, wird vom Ton zu Silben, dann zu gelesenen Wörtern, zu spontanen Wörtern zu gelesenen Sätzen zu spontanen Sätzen, zu gelesenen Texten zur spontanen Sprache und von dort zur alltags(nahen) Situation: vom Dialog bis zum unerwartet etwas gefragt werden. Systematisches Üben in solchen kleinen Schritten ohne vorzugreifen ist am effizientesten, so lange die Motivation nicht darunter leidet. Singen, Stimmen imitieren und Rumalbern zur Auflockerung zwischendurch ist deshalb auch sehr wichtig und schult sehr die Wahrnehmung der Stimme wenn es aufgenommen und danach angehört wird.
 
+Wahrnehmung
+
+Die Wahrnehmung ist immer die Voraussetzung um die Stimme und das Sprechen verändern zu können. Als erster Schritt ist es am leichtesten ein Merkmal zu erst einmal bei Anderen wahrzunehmen bevor es bei der eigenen Stimme wahrgenommen werden kann. Wenn ihr alleine übt dann schaut euch Videos an und bewertet die Stimme nach unterschiedlichen Kriterien wie Stimmlage, Register, Heiserkeit, Lautstärke, Anspannung, Emotionen, Betonung, Melodie und Ähnlichem. Später könnt ihr das auch im Alltag bei den Stimmen in eurem Umfeld tun, bevor ihr die eigene Stimme beobachtet.
+
 
 Taschenfalten
 -------------
@@ -27,10 +31,5 @@ TBD
 
 Twang
 -----
-
-TBD
-
-Sideways Yodeling
------------------
 
 TBD
