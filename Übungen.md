@@ -1,8 +1,7 @@
 ## Einleitung
 
 Räumliche und technische Bedingungen
-Um die App gut nutzen zu können ist ein stiller raum in dem es wenige Nebengeräusche gibt am besten und der Abstand zum Mikrofon sollte nicht zu groß sein.
-Für viele Übungen sind Spiegel oder Videoaufnahmen als zusätzliche Hilfen sehr gut.
+Um die App gut nutzen zu können ist ein stiller Raum in dem es wenige Nebengeräusche gibt am besten, ausserdem sollte der Abstand zum Mikrofon nicht zu groß sein. Für viele Übungen sind Spiegel oder Videoaufnahmen als zusätzliche Hilfen sehr gut. Um die Stimme nicht zu überlasten ist es wichtig schon vor dem Üben und währenddessen ausreichend Wasser zu trinken.
 
 Um die einezelnen Stimm- und Sprechmerkmale kontrollieren zu könne und das richtige Maß zu finden ist es immer gut zu vergleichen oder zu kontrastieren, also das gewünschte Merkmal einmal zu übertreiben und dann ein Negativbeispiel bzw. das Gegenteil aufzunehmen und diese beiden Aufnahmen zu nutzen um die dazwischenliegende Zielstimme zu finden.
 
