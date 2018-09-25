@@ -1,3 +1,6 @@
+_Stimmqualitäten welche beim trans* weiblichen Stimmtraining geübt werden können._
+
+
 ## Stimmmerkmale mit denen Stimmen in männlich und weiblich unterschieden werden
 
  1. Stimmlage
