@@ -1,3 +1,14 @@
+## Einleitung
+
+(Räumliche und technische Bedingungen)
+wenig Nebengeräusch, kurzer Abstand zum guten Mikrofon (Headset?) (aber nicht Übersteuern)
+Spiegel oder Videoaufnahmen als zusätzliche Hilfen
+
+Vergleichen: eine gute Übung ist es, das geübte Merkmal zu Übertreiben oder auch ein Negativbeispiel aufzunehmen und dann diese beiden Aufnahmen zu nutzen im die Zielstimme zu finden, besonders beim Üben der Betonung. (Monoton ggü übertrieben bitchy)
+
+üben: von ton zu silben zu gelesenen wörtern zu spontanen wörten gelesene sätze zu spontane sätze zu gelesenen Texten zu spontanen texten zur alltags(nahen) Situation: Dialog bis zum unerwartet etwas gefragt werden. Systematisches üben in kleinen schritten ohne vorgreifen ist am effizientesten, so lange die Motivation nicht darunter leidet (singen, stimmen imitieren und rumalbern zur auflockerung zwischendurch ist uA deshalb auch sehr wichtig)
+
+
 Taschenfalten
 -------------
 
