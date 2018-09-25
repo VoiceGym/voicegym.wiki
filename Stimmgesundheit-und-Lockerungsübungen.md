@@ -42,7 +42,7 @@ Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist e
 
 ### Körper aufwärmen und Atemübungen
 
-Die Reihenfolge der Übungen ist zufällig.
+
  
 1. Oberkörper mit dem Ausatmen langsam nach vorne fallen lassen und hängen lassen. Beim Hängen lassen genießen wie sich die Muskeln langsam entspannen. Wenn ihr locker seit schaukelt euer Körper leicht im Rhythmus der Atmung und der Kopf hängt so dass ihn jemand anderes frei bewegen könnte (also nicht den Kopf mit der Muskulatur festhalten) Anschliessend langsam Wirbel für Wirbel aufrichten, zuletzt den Kopf. Lasst euch bei dieser Übung Zeit. 
 
@@ -54,7 +54,15 @@ Die Reihenfolge der Übungen ist zufällig.
 
 5. Eine Minute lang Hampelmänner ''Jumping Jacks'' springen. Anschliessend Entspannen.
 
-6. Vom Hals ausgehend mit der linken Hand die Muskeln auf eure rechte Körperseite abklopfen
+6. Von den Schultern ausgehend mit der linken Hand die Muskeln auf eurer rechte Körperseite abklopfen und andersherum.
+
+Lockerung / Aktivierung der Artikulationsmuskulatur (Zunge, (Kiefer, Hals, KK.), Lippen und Gesicht):
+
+Mundboden massieren
+Nacken massieren
+Wangen Lockern
+Zitrone/ Pfannkuchen
+Blubbern/Lippenflattern groß und klein stl._>sth.
 
 ### Stimme aufwärmen
 
