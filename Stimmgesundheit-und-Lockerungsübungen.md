@@ -13,9 +13,10 @@ Beispiel: wenn ihr schon locker seid braucht ihr vermutlich weniger Lockerungsü
 Wenn ihr Stimmprobleme habt sind auch nicht alle Stimmübungen die wir vorstellen möglich und es ist äusserst wahrscheinlich dass sich eure Probleme noch verschlimmern. Euch einmal diagnostizieren zu lassen wäre sehr wichtig. Es kann durch Über- und Fehlbelastungen zu bleibenden Stimmschäden bis hin zum dauerhaften Stimmverlust kommen wenn ihr nicht auf eure Stimme achtet. Durch Stimmprobleme wird die Stimme meist tiefer, heiserer und rauer, also das Gegenteil von dem was ihr mit den Übungen erreichen wollt.
 Es ist wichtig, dass ihr eine gesunde Stimme für die Stimmübungen auf dieser Seite habt.
 
-Generell wäre es auch wirklich hilfreich wenn ihr stimmschädigendes Verhalten unterlasst.
-
 Stimmschädigendes Verhalten:
+Generell wäre es auch wirklich hilfreich wenn ihr stimmschädigendes Verhalten unterlasst. Dazu gehört unter anderem:
+{positiv formulieren? zB: genug trinken, ausrechend Schlaf, regelmäßiger Lebensrhythmus, Pausen und Entspannungsphasen, auf psychisches und körperl. Wohlbefinden achten, die Stimme schonen...}
+
 - Rauchen (egal ob Tabak oder auch den hygroskopischen Propylenglykoldampf (Dampfen))
 - Alkohol
 - häufiges Räuspern
@@ -43,30 +44,28 @@ Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist e
 
 Die Reihenfolge der Übungen ist zufällig.
  
-1. Oberkörper mit einem hörbaren Ausatmen nach vorne fallen lassen. Kurz hängen lassen. Sobald ihr einatmen müsst, Wirbel für Wirbel zusammen mit dem Einatmen aufrichten. 
+1. Oberkörper mit dem Ausatmen langsam nach vorne fallen lassen und hängen lassen. Beim Hängen lassen genießen wie sich die Muskeln langsam entspannen. Wenn ihr locker seit schaukelt euer Körper leicht im Rhythmus der Atmung und der Kopf hängt so dass ihn jemand anderes frei bewegen könnte (also nicht den Kopf mit der Muskulatur festhalten) Anschliessend langsam Wirbel für Wirbel aufrichten, zuletzt den Kopf. Lasst euch bei dieser Übung Zeit. 
 
-2. Schultern stark hochziehen, 10 Sekunden halten und gleichzeitig einatmen, bewusst aufrichten und während dem ausatmen die Schultern fallen lassen (5x)
+2. Schultern hochziehen, 10 Sekunden halten, mit dem Ausatmen die Schultern fallen lassen. Sich einen Moment Zeit nehmen um zu spüren wie sich die Schultern nach dem Fallenlassen lockern. (5x wh.)
 
-3. Auf Zehenspitzen stehend, abwechselnd links und rechts versuchen nach etwas zu greifen was ihr gerade so (nicht mehr) erreichen könnt.
+3. Auf Zehenspitzen stehend, abwechselnd links und rechts versuchen nach etwas zu greifen was ihr gerade so (nicht mehr) erreichen könnt. Anschließend lockern & ausschütteln. wh.
 
 4. In den Bauch atmen. Eine Hand auf den Bauch legen und bewusst so atmen dass euer Bauch die Hand bewegt. Dabei solltet ihr den Atem ganz von allein fließen lassen ohne zu versuchen ihn zu kontrollieren. Spürt einfach nur die Bewegung eures Atems. Wenn ihr angespannt seid ist diese Übung leichter im Liegen und mit geschlossenen Augen. Die für Stimmübungen hilfreichste Atmung geschieht ganz von allein, die meiste Bewegung findet dabei am Bauch (das Zwerchfell ist der Hauptatmmuskel) statt. Achtet auch bei den Übungen darauf dass ihr nicht zu hoch atmet, etwa indem ihr die Schultern hochzieht. Falls das geschieht hilft es oft wieder auf eine entspannte aufgerichtete Haltung zu achten und anschließend einige Male entspannt mit geschlossenen Augen auf "Schschsch" auszuatmen. Wenn das nicht reicht helfen Entspannungsübungen wie zum Beispiel progressive Muskelentspannung.
 
-5. Eine Minute lang Hampelmänner ''Jumping Jacks'' springen.
+5. Eine Minute lang Hampelmänner ''Jumping Jacks'' springen. Anschliessend Entspannen.
 
 6. Vom Hals ausgehend mit der linken Hand die Muskeln auf eure rechte Körperseite abklopfen
 
 ### Stimme aufwärmen
 
-Denkt an ein ein Glas Wasser, welche ihr zwischen den Übungen schlucken könnt um z.B. räuspern zu vermeiden
+Denkt an ein ein Glas Wasser, welche ihr zwischen den Übungen trinken könnt um z.B. räuspern zu vermeiden
 
 1. Atmung vertiefen, mehrfach kurz in den Bauch einatmen, auf ffff ausatmen.
 
-2. Gähnen simulieren. Achtet darauf wie sich euer Rachen dabei anfühlt.
+2. Gähnen simulieren. Achtet darauf wie sich euer Rachen dabei anfühlt und sich das Gefühl der Entspannung ausbreitet.
 
-3. Summen, bitte auf die Buchstaben u und i anfangen.
+3. Summen (=mmmm?), bitte auf die Buchstaben u und o anfangen. kurzes glissando abwärts.
 
-4. Aufsteigendes Glissando, bei knapp über 100 Hz anfangen einen Ton (ruhig auf i,u,e,o und a) zu singen und den Ton kontinuierlich anheben bis etwa 300 Hz. Versucht nicht vor dem üben eure Extreme auszuloten.
+4. Aufsteigendes Glissando, in einer bequemen Lage anfangen einen Ton (ruhig auf i,u,e,o und a) zu singen und den Ton anheben. Versucht nicht vor dem üben eure Extreme auszuloten, ihr könnt mit dem Aufwärmen den Tonumfang langsam steigern. Dabei ist es wichtig rechtzeitig zu atmen. Wenn ihr versucht länger zu singen als ihr Luft habt ist das für die Stimme Kontraproduktiv. Wenn ihr nur sehr kurz Luft habt ist das ein Hinweise auf eine ineffiziente und oder heisere Stimmgebung, etwa wenn ihr sehr viel haucht. Das kann, genauso wie eine sehr hohe oder sehr laute Stimmgebung, zu Problemen führen.
 
-5. Absteigendes Glissando, bei etwa 300 Hz einen Ton singen und versuchen ihn kontinierlich auf etwa 100 Hz abzusenken
-
-Wenn ihr musikalisch seid und Töne trefft könnt ihr Übungen 4 und 5 auch gerne als Tonleitern singen.
+Wenn ihr musikalisch seid und Töne trefft könnt ihr Glissando-Übungen auch gerne als Tonleitern singen.
