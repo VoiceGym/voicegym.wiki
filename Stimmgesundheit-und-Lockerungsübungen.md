@@ -8,9 +8,9 @@ Weiter unten werden wir euch verschiedene Lockerungs- und Stimmaufwärmübungen 
 
 **Wichtig ist, dass ihr eure Schwächen kennt, und euch die entsprechenden Übungen für euch heraussucht.**
 
-Beispiel: wenn ihr schon locker seid braucht ihr vermutlich keine Lockerungsübungen. Wenn euere Körperspannung generell eher hoch ist braucht ihr eher keine anregenden Übungen machen. Fast alle profitieren aber von Lockerungs und Atemübungen.
+Beispiel: wenn ihr schon locker seid braucht ihr vermutlich weniger Lockerungsübungen. Wenn eure Körperspannung generell eher hoch ist braucht ihr eher keine anregenden Übungen machen. Alle profitieren aber von Lockerungs und Atemübungen vor den Übungen zur Stimme und Sprechen. Wie beim Sport fallen auch Stimmübungen deutlich leichter wenn ihr richtig aufgewärmt seid.
 
-Bei bestimmten Stimmstörungen sind auch nicht alle Stimmübungen die wir vorstellen möglich, euch einmal diagnostizieren zu lassen wäre hilfreich.
+Wenn ihr Stimmprobleme habt sind auch nicht alle Stimmübungen die wir vorstellen möglich und es ist äusserst wahrscheinlich dass sich eure Probleme noch verschlimmern. Euch einmal diagnostizieren zu lassen wäre sehr wichtig. Es kann durch Über- und Fehlbelastungen zu bleibenden Stimmschäden bis hin zum dauerhaften Stimmverlust kommen wenn ihr nicht auf eure Stimme achtet. Durch Stimmprobleme wird die Stimme meist tiefer, heiserer und rauer, also das Gegenteil von dem was ihr mit den Übungen erreichen wollt.
 Es ist wichtig, dass ihr eine gesunde Stimme für die Stimmübungen auf dieser Seite habt.
 
 Generell wäre es auch wirklich hilfreich wenn ihr stimmschädigendes Verhalten unterlasst.
@@ -18,12 +18,18 @@ Generell wäre es auch wirklich hilfreich wenn ihr stimmschädigendes Verhalten 
 Stimmschädigendes Verhalten:
 - Rauchen (egal ob Tabak oder auch den hygroskopischen Propylenglykoldampf (Dampfen))
 - Alkohol
-- Kaffee und schwarzer Tee
 - häufiges Räuspern
+- Überlasten der Stimme
+- zu wenig Trinken
+- Schreien und Sprechen in lauten Umgebungen
+- zu wenig und unregelmäßigen Schlaf
+- Essen vor dem Schlafen (das kann Reflux verursachen)
+- Kaffee und schwarzer Tee, saures und scharfes Essen
+
 
 ## Aufwärmen und Lockerungsübungen
 
-Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist euer Kreislauf? 
+Wie verspannt ist euer Nacken? Wie ist eure Schulterhaltung allgemein? Wie ist eure Atmung? 
 
 ### Körper aufwärmen und Atemübungen
 
