@@ -11,24 +11,26 @@
 
 ## Einleitung
 
-Die App Voicegym gibt einfaches visuelles Feedback zur Tonlage und zur Betonung. Unter guten Aufnahmebedingungen auch zum Stimmregister (dicke, dünne behauchte/überkompensierte Phonation), dies wird im Spektrogramm sichtbar als Geräusch "unten" und "oben".
+Die App Voicegym gibt visuelles Feedback zur Tonlage und zur Betonung. Unter guten Aufnahmebedingungen auch zum Stimmregister (dicke, dünne behauchte/überkompensierte Phonation), dies wird im Spektrogramm sichtbar als Geräusch unten in den tiefen Frequenzen und oben in den hohen Frequenzen.
 
 Wie die einzelnen Merkmale im Spektrogramm zu sehen sind, und wie sie geübt werden können erfahrt ihr hier getrennt je nach Merkmal.
 
 ## Elemente des Stimmtrainings
 
 ### 1. Stimmlage
-Die Zielstimmlage ist zwischen 170 und 220 Hertz (auch mal kurz darüber). Es ist möglich auf 150 oder sogar kurzzeitig auf 130 Hertz zu sprechen und feminin zu klingen wenn alle übrigen Kriterien passen, auch viele ältere cis Frauen tun das, aber die Stimme klingt dann nicht mehr so eindeutig feminin. Zum Üben ist es hilfreich lieber in einer höheren Zielstimmlage zu bleiben, damit die Stimme auch in Situationen in denen die Stimme entspannt wird oder nicht so darauf geachtet wird tiefer ist als gewollt. 
+Die Zielstimmlage ist zwischen 170 und 220 Hertz (auch mal kurz darüber). Es ist möglich auf 150 oder sogar kurzzeitig auf 130 Hertz zu sprechen und feminin zu klingen wenn alle übrigen Kriterien passen, auch viele ältere cis Frauen tun das, aber die Stimme klingt dann nicht mehr so eindeutig feminin. Zum Üben ist es hilfreich lieber in einer höheren Zielstimmlage zu bleiben, damit die Stimme auch in Situationen in denen die Stimme entspannt wird oder nicht so darauf geachtet wird nicht tiefer ist als gewollt. 
 
 Die durchschnittliche Sprechstimmlage für Frauen im deutschen liegt bei 170 Hz, jüngere Frauen sprechen oft deutlich höher und ältere Frauen tiefer.
 
 ### 2. Register
-Mit Register werden im Gesang die unterschiedlichen Arten bezeichnet auf die die Stimmlippen schwingen. In der tiefen Sprechstimme sind die Stimmlippen locker und deshalb kurz und dick. Sie schwingen deshalb langsam (also tief) und mit der ganzen Masse der Stimmlippen, die Schwingungsbewegung ist groß, also die Öffnung zwischen den Stimmlippen groß und der Verschluss über die ganze Länge und mit dem ganzen Umfang der Stimmlippen. Das wird auch als Brustregister bezeichnet. 
+Mit Register werden im Gesang die unterschiedlichen Arten bezeichnet auf die die Stimmlippen schwingen. In der tiefen Sprechstimme sind die Stimmlippen locker und deshalb kurz und dick. Sie schwingen deshalb langsam (also tief) und mit der ganzen Masse der Stimmlippen, die Schwingungsbewegung ist groß, also ist auch die größte Öffnung zwischen den Stimmlippen groß und der Verschluss der Stimmlipen findet über die ganze Länge und mit dem ganzen Umfang der Stimmlippen statt. Das wird auch als Brustregister bezeichnet. 
+https://upload.wikimedia.org/wikipedia/commons/e/eb/Vocal_fold_animated.gif
 
-Das Kopfregister oder Falsett ist deutlich höher. Die Stimmlippen sind deutlich stärker gespannt, deshalb sind sie länger und dünner. In diesem Register schwingen vor allem die Ränder der Stimmlippen, und in der Verschlussphase der Schwingung berühren sich ebenfalls nur die Ränder oder die Stimmlippen berühren sich möglicherweise auch nicht mehr auf der vollen Länge. Geübte Sängerinnen können ohne hörbaren Bruch, also fliessend, die Register ineinander übergehen lassen. Diese Fähigkeit ist auch für einen feminineren Stimmklang entscheidend, denn das Ziel ist die Stimme vor allem in diesem Übergangsbereich, der Randkantenschwingung, zu benutzen. 
+Das Kopfregister oder Falsett ist deutlich höher. Die Stimmlippen sind deutlich stärker gespannt, deshalb sind sie länger und dünner. In diesem Register schwingen vor allem die Ränder der Stimmlippen, und in der Verschlussphase der Schwingung berühren sich ebenfalls nur die Ränder oder die Stimmlippen berühren sich möglicherweise auch nicht mehr auf der vollen Länge. 
+https://upload.wikimedia.org/wikipedia/commons/3/3c/Vocal_fold_falsett_animated.gif
+Geübte Sängerinnen können ohne hörbaren Bruch, also fliessend, die Register ineinander übergehen lassen. Diese Fähigkeit ist auch für einen feminineren Stimmklang entscheidend, denn das Ziel ist die Stimme vor allem in diesem Übergangsbereich, der Randkantenschwingung, zu benutzen. 
 
-Cis Frauen benutzen ihre Bruststimme seltener und meist nur kurz, oder beim Sprechen in großer Lautstärke. Zur Betonung kann jedoch auch das Falsett verwendet werden, was wiederum die meisten cis Männer nur sehr selten beim Sprechen benutzen. Zum üben der Randkantenschwingung hat es sich bewährt zuerst das Falsett zu üben, bis es auch in der Zielstimmlage benutzt werden kann. Dann kann vorsichtig der Übergangsbereich der Randkantenschwingung geübt werden. Das wichtigste dabei ist nicht wieder in den tiefen Brustregisterbereich zurückzufallen, auch nicht kurzzeitig. 
-
+Cis Frauen benutzen ihre Bruststimme seltener und meist nur kurz, oder beim Sprechen in großer Lautstärke. Zur Betonung kann jedoch auch das Falsett verwendet werden, was wiederum die meisten cis Männer nur sehr selten beim Sprechen benutzen. Zum Üben der Randkantenschwingung hat es sich bewährt zuerst das Falsett zu üben, bis es auch in der Zielstimmlage benutzt werden kann. Dann kann vorsichtig der Übergangsbereich der Randkantenschwingung geübt werden. Das wichtigste dabei ist nicht wieder in den tiefen Brustregisterbereich zurückzufallen, auch nicht kurzzeitig. 
 Das passiert vor allem bei Lauten wie dem A und am Satzende zu Beginn noch recht häufig. Die Register sind im Spektrogramm nur schwer zu sehen, wenn die Stimmlippen nicht vollständig schließen gibt es flüsternd klingende Geräusche die im tiefen Bereich und im oberen Bereich des Spektrogramms sichtbar sind, wenn ihr ein gutes Mikrofon habt und in einem stillen Raum seid. Es sieht aus wie wenn man ffffff sagt, nur leiser und während des Sprechens. Wenn die Stimmlippen nicht auf ganzer Länge schließen kommt immer etwas mehr Luft mit durch und die hört man und sieht man auch im Spektrogramm, und die Stimme klingt leise, etwas flüsternd und vor allem weicher. 
 
 Das Ziel ist, dass die Stimme vor nur noch weicher klingt, aber das flüsternde Geräusch zunehmend reduziert werden kann.
